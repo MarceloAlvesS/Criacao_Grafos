@@ -1,0 +1,14 @@
+body {
+    margin: 0px;
+}
+
+input#entradas {
+    font-size: 1.5em;
+}
+
+div#drawArea {
+    border: solid black 1px;
+    width: 80vh;
+    height: 80vh;
+    margin: auto;
+}
